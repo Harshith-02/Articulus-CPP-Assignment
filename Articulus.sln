@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.30626.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Raster", "Raster.vcxproj", "{BFB17126-230D-4B57-8A92-FEDC1CB08913}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Fit", "Fit.vcxproj", "{F415DFFA-289A-4FBA-8F5A-8D7AB4AAC67D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tests", "Tests.vcxproj", "{8DC0DC89-16B0-43C9-A2EB-62E8989A6EB4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFB17126-230D-4B57-8A92-FEDC1CB08913}.Debug|Win32.ActiveCfg = Debug|Win32
+		{BFB17126-230D-4B57-8A92-FEDC1CB08913}.Debug|Win32.Build.0 = Debug|Win32
+		{BFB17126-230D-4B57-8A92-FEDC1CB08913}.Release|Win32.ActiveCfg = Release|Win32
+		{BFB17126-230D-4B57-8A92-FEDC1CB08913}.Release|Win32.Build.0 = Release|Win32
+		{F415DFFA-289A-4FBA-8F5A-8D7AB4AAC67D}.Debug|Win32.ActiveCfg = Debug|Win32
+		{F415DFFA-289A-4FBA-8F5A-8D7AB4AAC67D}.Debug|Win32.Build.0 = Debug|Win32
+		{F415DFFA-289A-4FBA-8F5A-8D7AB4AAC67D}.Release|Win32.ActiveCfg = Release|Win32
+		{F415DFFA-289A-4FBA-8F5A-8D7AB4AAC67D}.Release|Win32.Build.0 = Release|Win32
+		{8DC0DC89-16B0-43C9-A2EB-62E8989A6EB4}.Debug|Win32.ActiveCfg = Debug|Win32
+		{8DC0DC89-16B0-43C9-A2EB-62E8989A6EB4}.Debug|Win32.Build.0 = Debug|Win32
+		{8DC0DC89-16B0-43C9-A2EB-62E8989A6EB4}.Release|Win32.ActiveCfg = Release|Win32
+		{8DC0DC89-16B0-43C9-A2EB-62E8989A6EB4}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
